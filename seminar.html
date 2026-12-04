@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seminar | Matteo Cavalleri</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <div>
+        <h1><a href="https://matteo.cavalleri.eu/">MATTEO|CAVALLERI</a></h1>
+        <div class="title">Quantum Mechanic // Digital Discoverer</div>
+      </div>
+      <div class="header-meta">
+        <div>05_Seminars</div>
+        <div><a href="index.html">← all decks</a></div>
+      </div>
+    </header>
+
+    <main>
+      <a class="back-link" href="index.html">← 01_Decks</a>
+
+      <div id="seminar-status" class="status-msg" hidden></div>
+
+      <article id="seminar" class="hidden" aria-live="polite">
+        <h2 id="seminar-title" class="seminar-title"></h2>
+        <p id="seminar-coauthors" class="seminar-coauthors hidden"></p>
+
+        <div class="viewer-shell" id="viewer-shell">
+          <div class="viewer-stage" id="viewer-stage">
+            <div class="viewer-loading" id="viewer-loading">Loading slides…</div>
+            <canvas id="viewer-canvas" aria-label="Seminar slide"></canvas>
+            <button type="button" class="viewer-nav-hit viewer-nav-hit--prev" id="hit-prev" aria-label="Previous slide"></button>
+            <button type="button" class="viewer-nav-hit viewer-nav-hit--next" id="hit-next" aria-label="Next slide"></button>
+          </div>
+          <div class="viewer-toolbar">
+            <div class="viewer-controls">
+              <button type="button" class="viewer-btn" id="btn-prev" aria-label="Previous slide">← Prev</button>
+              <span class="viewer-page" id="page-indicator">— / —</span>
+              <button type="button" class="viewer-btn" id="btn-next" aria-label="Next slide">Next →</button>
+            </div>
+            <button type="button" class="viewer-btn" id="btn-fullscreen" aria-label="Toggle fullscreen">Fullscreen</button>
+          </div>
+        </div>
+
+        <section id="section-info" class="meta-block hidden">
+          <span class="section-header">02_Information</span>
+          <ul class="meta-list" id="info-list"></ul>
+        </section>
+
+        <section id="section-abstract" class="meta-block hidden">
+          <span class="section-header">03_Abstract</span>
+          <p class="abstract-text" id="abstract-text"></p>
+        </section>
+
+        <section id="section-photos" class="meta-block hidden">
+          <span class="section-header">04_Photos</span>
+          <ul class="photo-grid" id="photo-grid"></ul>
+        </section>
+
+        <section id="section-video" class="meta-block hidden">
+          <span class="section-header">05_Video</span>
+          <div class="video-embed hidden" id="video-embed"></div>
+          <p class="video-link hidden" id="video-link"></p>
+        </section>
+      </article>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+      <button type="button" class="viewer-btn lightbox-close" id="lightbox-close" aria-label="Close photo">Close ✕</button>
+      <button type="button" class="viewer-btn lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Previous photo">←</button>
+      <figure class="lightbox-figure">
+        <img class="lightbox-img" id="lightbox-img" alt="">
+        <figcaption class="lightbox-counter" id="lightbox-counter"></figcaption>
+      </figure>
+      <button type="button" class="viewer-btn lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Next photo">→</button>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>Developed by <a href="https://matteo.cavalleri.eu/">teowaits</a> — MIT License // Built with IBM Plex Mono</p>
+    </footer>
+  </div>
+
+  <script type="module" src="js/viewer.js"></script>
+</body>
+</html>
