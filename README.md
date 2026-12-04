@@ -67,4 +67,5 @@ PDFs in this folder are large (~230 MB total). Fine for private hosting. For G
 
 ## License
 
-MIT — content of the slides remains owned by their author.
+- **Code** (`*.html`, `css/`, `js/`): MIT. See [`LICENSE`](LICENSE).
+- **Slides** (`PDF/`): © Matteo Cavalleri, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Wiley retains all rights to its name and logo; third-party images and event photos are excluded. See [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
